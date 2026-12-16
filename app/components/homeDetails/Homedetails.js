@@ -24,21 +24,39 @@ const Homedetails = () => {
             </h4>
             <div className="space-y-2">
               <h5 className="text-xl sm:text-3xl text-[#f4e7d4] font-bold">
+                SDE - 1 Full Stack Developer
+              </h5>
+              <p className="text-sm sm:text-base text-[#f4e7d4] italic font-medium">
+                Infinite Locus, from October 2026 to December 2026
+              </p>
+              <p className="text-sm sm:text-base text-[#f4e7d4] font-medium">
+                At Infinite Locus, I worked as an SDE-1 Full Stack Developer on
+                altRx, a multi-brand GLP-1 telehealth platform powering altRx,
+                Trinity Meds, and NextMeds. I raised checkout conversion from 30%
+                to 54% within two months and built 30+ landing and product pages
+                using Vue.js and Nuxt.js on a Python backend. I also built a new
+                product segment for the launch of the Torq, hair, and derm product
+                lines, and contributed to the React patient portal and the Next.js
+                storefront for Keel, the client&#39;s new supplements brand.
+              </p>
+            </div>
+            <div className="space-y-2">
+              <h5 className="text-xl sm:text-3xl text-[#f4e7d4] font-bold">
                 Software Engineer Consultant & Lead
               </h5>
               <p className="text-sm sm:text-base text-[#f4e7d4] italic font-medium">
-                Muno AI Pvt. Ltd., from February 2026 to Till Date
+                Muno AI Pvt. Ltd., from February 2026 to October 2026
               </p>
               <p className="text-sm sm:text-base text-[#f4e7d4] font-medium">
-                At Muno AI, I worked as a Software Engineer Lead and currently
-                continue as a Consultant, leading the development of MindTraqk,
+                At Muno AI, I worked as a Software Engineer Lead and then
+                continued as a Consultant, leading the development of MindTraqk,
                 an AI-powered workforce intelligence SaaS platform. From
                 architecture to deployment, I built and scaled the platform
                 using React, Node.js, TypeScript, and MongoDB, integrating
                 OpenAI and open-source LLMs for deep work detection, burnout
                 analysis, and productivity insights. I also led the engineering
-                team and am currently contributing to the development of the
-                platform’s next-generation V2 architecture and AI capabilities.
+                team and contributed to the development of the platform’s
+                next-generation V2 architecture and AI capabilities.
               </p>
             </div>
             <div className="space-y-2">
@@ -235,8 +253,8 @@ const Homedetails = () => {
           <u>
             <Link
               className="ml-1 sm:ml-2 cursor-pointer sm:opacity-70 sm:hover:opacity-100 transition duration-500"
-              href={"/resume.pdf"}
-              download={"resume.pdf"}>
+              href={"/Saksham-Soni-Resume.pdf"}
+              download={"Saksham-Soni-Resume.pdf"}>
               curriculum
             </Link>
           </u>

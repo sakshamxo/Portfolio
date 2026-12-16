@@ -82,14 +82,13 @@ const Mainproject1 = () => {
                 ensuring higher user satisfaction.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               By transforming No Nasties’ digital presence, I delivered a
               website that reflects the brand’s sustainable philosophy while
               offering customers a smooth and engaging experience, positioning
               them as a leader in eco-friendly fashion.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include React.
           </p>

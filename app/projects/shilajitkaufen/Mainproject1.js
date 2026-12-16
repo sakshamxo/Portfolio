@@ -84,14 +84,13 @@ const Mainproject1 = () => {
                 and engagement.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               This project highlights my expertise in merging robust e-commerce
               solutions with modern web technologies to deliver a platform that
               aligns with the brand’s vision and engages its audience
               effectively.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include React.
           </p>

@@ -2,6 +2,13 @@
 
 export const projects = [
   {
+    id: 24,
+    title: "altRx",
+    shorttitle: "GLP-1 Telehealth Platform (Vue.js / Nuxt.js)",
+    image: "/altrxmock.webp",
+    link: "/projects/altrx",
+  },
+  {
     id: 1,
     title: "MindTraqk",
     shorttitle: "AI Workforce Intelligence Platform (SaaS Application)",

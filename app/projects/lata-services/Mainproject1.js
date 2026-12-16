@@ -76,14 +76,13 @@ const Mainproject1 = () => {
                 reach.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               Through innovative design and development, I provided LATA
               Services with a digital platform that effectively showcases their
               expertise and facilitates connections with Australian
               organizations seeking high-value, tech-enabled solutions.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include Wordpress.
           </p>

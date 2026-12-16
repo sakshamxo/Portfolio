@@ -79,14 +79,13 @@ const Mainproject1 = () => {
                 search engine visibility.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               By combining innovative design principles and robust development
               practices, I created a platform that showcases Urban Hunter’s
               services effectively while supporting their mission to help
               businesses succeed.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include Wordpress.
           </p>

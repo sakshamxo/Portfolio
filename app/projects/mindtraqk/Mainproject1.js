@@ -102,15 +102,14 @@ const Mainproject1 = () => {
                 across large datasets.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               By building MindTraqk from the ground up — from idea validation to
               live deployment — I delivered a robust, AI-native workforce
               intelligence platform that automates task management, detects
               burnout, and provides leaders with data-driven insights to
               optimize team performance.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include: React, Vite, Tailwind, Zustand, TanStack Query, Node.js, Express, MongoDB, TypeScript, Docker, AWS, Redis, CI/CD,Opensouce LLM, and OpenAI.
           </p>

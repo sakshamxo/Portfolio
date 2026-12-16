@@ -86,8 +86,8 @@ const Mainproject1 = () => {
                 effectively.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               The new website not only provides a visually captivating
               experience but also ensures optimal functionality, making it
               easier for customers to connect with Orika’s philosophy and
@@ -95,7 +95,6 @@ const Mainproject1 = () => {
               Orika Flavors as a strong digital contender in the highly
               competitive spices and masala market.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include Shopify.
           </p>
