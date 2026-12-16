@@ -51,7 +51,7 @@ const Loading = ({ duration = 2000, onComplete }) => {
     // Fade out the whole component
     const fadeOutTimer = setTimeout(() => {
       setIsVisible(false);
-      onComplete();
+      onComplete?.();
     }, duration);
 
     return () => {

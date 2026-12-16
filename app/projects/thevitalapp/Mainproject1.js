@@ -101,14 +101,13 @@ const Mainproject1 = () => {
                 performance and response time.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               By addressing these challenges, I helped transform Retenzy into
               a highly efficient, user-friendly, and feature-rich solution,
               empowering Shopify merchants to enhance customer retention and
               drive business growth.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include React, Node.Js, Express.Js, SQL,
             Sequelize, Redux and Shopify Polaris.

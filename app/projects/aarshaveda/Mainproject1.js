@@ -78,13 +78,12 @@ const Mainproject1 = () => {
                 consistent shopping experience.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               This project showcases my ability to blend design aesthetics with
               functional e-commerce solutions, creating a digital presence that
               embodies Aarshaveda’s vision and values.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include Shopify.
           </p>

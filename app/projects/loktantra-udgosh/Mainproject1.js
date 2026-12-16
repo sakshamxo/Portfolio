@@ -83,15 +83,14 @@ const Mainproject1 = () => {
                 readers to navigate the website efficiently across devices.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               By migrating Loktantra Udghosh to a Next.js framework while
               keeping WordPress as the backend, I successfully optimized
               performance, delivered an interactive and visually appealing
               interface, and created a fast, user-friendly platform tailored to
               the needs of modern news readers.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include Next.js and Tailwind.
           </p>

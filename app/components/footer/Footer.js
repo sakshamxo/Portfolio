@@ -3,6 +3,9 @@ import "./Footer.css";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
+// Returns the current year so the footer updates automatically every year
+const getCurrentYear = () => new Date().getFullYear();
+
 const Footer = () => {
   useEffect(() => {
     AOS.init({ duration: 2000, once: true });
@@ -16,8 +19,10 @@ const Footer = () => {
     >
       <div className="footer-div">
         <p className="text-sm font-medium uppercase cursor-default text-[#f4e7d4]">
-          <span className="italic">@2024</span>
-          ,Saksham Soni
+          <span className="italic" suppressHydrationWarning>
+            &copy; {getCurrentYear()}
+          </span>
+          , Saksham Soni
         </p>
       </div>
     </footer>

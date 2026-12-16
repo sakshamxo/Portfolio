@@ -84,13 +84,12 @@ const Mainproject1 = () => {
                 guests.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               This project demonstrates my ability to create tailored websites
               that highlight a business&#39;s unique qualities while providing
               practical functionality and an engaging user experience.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include Wordpress.
           </p>

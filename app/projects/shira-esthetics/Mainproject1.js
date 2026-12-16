@@ -87,8 +87,8 @@ const Mainproject1 = () => {
                 identity.
               </p>
             </li>
-
-            <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg">
+          </ul>
+          <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
               By addressing these issues, I transformed Shira Esthetics’ website
               into a fast, visually appealing, and user-centric platform that
               truly reflects their commitment to innovation and excellence in
@@ -96,7 +96,6 @@ const Mainproject1 = () => {
               but also positioned the site for better conversions and engagement
               in the competitive skincare market.
             </p>
-          </ul>
           <p className="text-base sm:text-xl font-medium mb-4 md:mb-6 max-w-screen-lg text-[#f4e7d4]">
             Technologies and tools used include React and Shopify.
           </p>

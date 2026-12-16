@@ -1,13 +1,108 @@
-.homethird-div{
-    opacity: 1; 
-    transform: none;
-
+.homethird-div {
+  opacity: 1;
+  transform: none;
 }
-.glass-effect {
-    animation: floatText 5s ease-in-out infinite;
-  }
-  
-  @keyframes floatText {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
-  }
+
+/* ---------- interactive particle stage ---------- */
+
+.particle-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: crosshair;
+  touch-action: pan-y;
+  /* translucent so the page background shows through */
+  background:
+    radial-gradient(120% 90% at 50% 40%, rgba(244, 231, 212, 0.05), transparent 60%),
+    rgba(20, 20, 20, 0.35);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  box-shadow: inset 0 0 0 1px rgba(244, 231, 212, 0.1);
+}
+
+.particle-stage canvas {
+  display: block;
+}
+
+.particle-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-family: "Radio-Grotesk-Italic", "Radio Grotesk", sans-serif;
+  font-size: 15px;
+  color: rgba(244, 231, 212, 0.75);
+  background: rgba(25, 25, 25, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  pointer-events: none;
+  white-space: nowrap;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.particle-hint[data-hidden="true"] {
+  opacity: 0;
+  transform: translate(-50%, 8px);
+}
+
+.particle-hint-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8fd3ff;
+  box-shadow: 0 0 0 0 rgba(143, 211, 255, 0.6);
+  animation: hintPulse 2.2s ease-out infinite;
+}
+
+@keyframes hintPulse {
+  0% { box-shadow: 0 0 0 0 rgba(143, 211, 255, 0.55); }
+  100% { box-shadow: 0 0 0 12px rgba(143, 211, 255, 0); }
+}
+
+.particle-reshape {
+  position: absolute;
+  right: 22px;
+  top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 231, 212, 0.25);
+  background: transparent;
+  color: #f4e7d4;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.particle-reshape:hover {
+  border-color: rgba(244, 231, 212, 0.6);
+  background: rgba(244, 231, 212, 0.06);
+}
+
+.particle-reshape:focus-visible {
+  outline: 2px solid #8fd3ff;
+  outline-offset: 3px;
+}
+
+.particle-count {
+  opacity: 0.55;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .particle-hint-dot { animation: none; }
+}
+
+@media (max-width: 640px) {
+  .particle-hint { font-size: 13px; bottom: 18px; }
+  .particle-reshape { right: 14px; top: 14px; }
+}
