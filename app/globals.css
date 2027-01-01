@@ -1,3 +1,5 @@
+@import "lenis/dist/lenis.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -27,7 +29,6 @@ body {
   color: var(--foreground);
   background-color: var(--background);
   font-family: 'Radio Grotesk';
-  scroll-behavior: smooth;
 }
 
 @layer utilities {
@@ -78,4 +79,25 @@ body {
 }
 .loadingheading{
   font-family: 'Radio-Grotesk-Italic';
+}
+
+/* Scrollbar: hide the track, show only the thumb */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 231, 212, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 231, 212, 0.55);
+}
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244, 231, 212, 0.35) transparent;
 }

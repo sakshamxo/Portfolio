@@ -1,4 +1,5 @@
 import "./globals.css";
+import SmoothScroll from "./components/SmoothScroll";
 
 
 
@@ -31,9 +32,9 @@ export default function RootLayout({ children }) {
       <body
         suppressHydrationWarning
         id="top"
-        className="max-w-screen-2xl mx-auto px-4 sm:px-6 md:px-10 xl:px-16 overflow-x-hidden scroll-smooth"
+        className="max-w-screen-2xl mx-auto px-4 sm:px-6 md:px-10 xl:px-16 overflow-x-hidden"
       >
-        {children}
+        <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
   );

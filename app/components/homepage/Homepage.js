@@ -15,7 +15,7 @@ const Homepage = () => {
           data-aos="fade-up"
           className="title-summary text-3xl sm:text-5xl text-[#f4e7d4]">
           {" "}
-          <i>Hello,</i> I am Saksham, a Software Engineer & Tech Lead with 2+
+          <i>Hello,</i> I am Saksham, a Software Engineer with 2.7+
           years of experience building scalable, AI-powered, and full-stack web
           applications. I specialize in React.js, Next.js, Node.js, and the MERN
           stack, crafting seamless user interfaces, dynamic dashboards, and
@@ -23,7 +23,7 @@ const Homepage = () => {
           at Muno AI Pvt. Ltd., an AI-driven workforce intelligence platform -
           building everything from architecture to frontend, backend, and AI
           integrations, while mentoring a team of developers to deliver
-          production-ready solutions.I thrive on transforming complex ideas into
+          production-ready solutions. I thrive on transforming complex ideas into
           impactful digital experiences that blend functionality with design.
           Whether it’s optimizing backend workflows, building interactive UIs,
           or deploying scalable solutions, my goal is to create software that

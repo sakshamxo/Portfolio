@@ -23,8 +23,8 @@ const Homethird = () => {
           data-aos="fade-up"
           className="space-y-6 sm:space-y-10 homethird-div">
           <h4 className="text-2xl sm:text-4xl text-[#f4e7d4]">
-            <i>Hey,</i> I&#39;m Saksham Soni. Bhopal is my hometown, and I&#39;m
-            24 years old. In high school, I developed a keen interest in
+            <i>Hey, </i>I&#39;m Saksham Soni. Bhopal is my hometown, and I&#39;m
+            26 years old. In high school, I developed a keen interest in
             technology and programming, leading me to pursue a degree in
             computer applications and pursue the field of software development
             and the web.
@@ -64,6 +64,13 @@ const Homethird = () => {
             systems, optimized AI conversation pipelines, and developed
             AI-powered support and knowledge management modules while working
             across React.js, Vue.js, Go, and Ruby on Rails.
+          </h4>
+          <h4 className="text-2xl sm:text-4xl text-[#f4e7d4]">
+            At Infinite Locus, I worked as an SDE-1 Full Stack Developer on
+            altRx, a multi-brand GLP-1 telehealth platform. I raised checkout
+            conversion from 30% to 54%, built 30+ landing and product pages
+            using Vue.js and Nuxt.js, and contributed to the React patient
+            portal and the Next.js storefront for Keel.
           </h4>
           <h4 className="text-2xl sm:text-4xl text-[#f4e7d4]">
             As a software engineer skilled in React.js, Next.js, Node.js, and
